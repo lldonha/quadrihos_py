@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "Davi e Golias — Book Frame",
+    "channel": "Caminho da Vida",
+    "fps": 30,
+    "layout": "book_16x9",
+    "alternate_side_start": "left"
+  },
+  "audio": {
+    "path": "data/voice.wav"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "side": "left",
+      "image": "media/scene1.png",
+      "text": "Todo mundo enfrenta gigantes: dívidas, inseguranças, diagnósticos. Hoje veremos como um jovem pastor venceu o maior guerreiro do seu tempo — e como você escolhe suas cinco pedras."
+    },
+    {
+      "id": 2,
+      "side": "right",
+      "image": "media/scene2.png",
+      "text": "Israel e filisteus estavam em lados opostos de um vale. Por quarenta dias, Golias desafiava: quem ousa me enfrentar? O medo calou o povo; Saul, alto e experiente, estava sem resposta."
+    }
+  ]
+}

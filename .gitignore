@@ -1,0 +1,11 @@
+
+# venv
+venv/
+.env
+# outputs
+output/
+data/voice.wav
+data/output/
+# OS
+.DS_Store
+Thumbs.db
